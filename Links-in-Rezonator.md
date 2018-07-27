@@ -31,8 +31,8 @@ Gaps occur between the two elements in a link. The gap is defined by its link, a
 Name | Description
 --- | ---
 linkID | Each entry in the gapGrid corresponds to a unique link, with its own linkID  
-gapListWords | list of words (if any) occurring in the gap between source and goal   
-gapListTokens | same, but for all tokens (words, pause, laugh, grunt...)  
-gapWordCount | integer value: number of words in the gap between source and goal  
-gapTokenCount | integer value: number of tokens (words, pause...) in gap between source and goal  
-gapUnitCount | integer value: number of intonation unit boundaries in the gap  
+gapListWords | list of words (if any) occurring in the gap between source and goal (denoted by wordID)   
+gapListTokens | same, but for all tokens (words, pause, laugh, grunt...) (denoted by wordID)  
+gapWordCount | number of words in the gap between source and goal (integer value)  
+gapTokenCount | number of tokens (words, pause...) in gap between source and goal (integer value)  
+gapUnitCount | number of intonation unit boundaries in the gap (integer value)  
