@@ -11,7 +11,8 @@ The key to the linkGrid is the relationship between source (first node), goal (s
 Name | Description
 --- | ---
 linkID | unique integer identifier for each link (independent of link type, tier, etc.)  
-chainID | unique integer identifier for the chain that this link belongs to source node from which the link begins (source, head)  
+chainID | unique integer identifier for the chain that this link belongs to     
+source | node from which the link begins (source, head)  
 goal | node to which the link connects (destination, dependent, modifier)  
 role | relation between source and goal  
 reverse | FALSE  (by default, the direction is from source first to goal second, vs. reversed)  
