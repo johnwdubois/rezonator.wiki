@@ -1,4 +1,3 @@
-# Links in Rezonator
 The concept of a link represents a powerful tool for showing relationships of all kinds in Rezonator. Links include traditional relationships between two words, such as syntactic dependency (head-dependent, head-modifier); anaphora/coreference/tracking (referent-antecedent), linear sequence or word order (first-second); and so on. And of course, links show resonance itself (base-target).
 
 Links can be thought of as edges (or arcs) in graph theory, defining the relationship between two nodes (or vertices). Links can be "directed" (pointing from source to goal) or "undirected" (symmetric or bidirectional). 
