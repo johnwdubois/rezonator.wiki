@@ -36,7 +36,6 @@ Sign    |	User signs in securely with username, leaves signature on all links cr
 Session    |    Each session gets a unique ID, which is attached to all links created, games played, etc.
 Unicode	|	Use Noto Sans font for all functions
 Undo	|	Control-Z undoes most recent function
-
 ---	| 	---   
 Games 1	|	RezTet: Guide each line of words into place, to make a Duet, Trio, Quartet...
 Stick/Float	|	each unit in stack becomes an object, called a "stick", that can float around the 
