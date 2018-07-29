@@ -1,4 +1,4 @@
-****RezTet is a game of resonance played with words. The pace heats up as you start with a Duet, then advance to Trio, Quartet, Quintet, Sextet and beyond. Hint: Rez is the key!
+RezTet is a game of resonance played with words. The pace heats up as you start with a Duet, then advance to Trio, Quartet, Quintet, Sextet and beyond. Hint: Rez is the key!
 
 In RezTet, a line of words drifts into view from off-screen left. You try to guide the words into their proper place: move the line up or down, left or right. Push one word to the right to align it vertically -- or move a whole sequence of words to the right with one well-placed push. When game time's up, the winning combination maximes rezonance, while minimizing empty cells. MaxRez! 
 
