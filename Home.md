@@ -18,7 +18,7 @@ As a research tool, it is designed for:
 * data analytics
 
 As a game design platform, the focus is on creating Games With a Purpose (GWAP), with appealing game play and clear visualization. An example of a game built with Rezonator is:
-* RezTet (currently under development)
+* [RezTet](https://github.com/johnwdubois/rezonator_v2/wiki/6.1--RezTet:-A-game-of-words-in-all-the-right-places) (currently under development)
 
 At the same time, Rezonator games capture lots of interesting information about user choices and actions, offering rich support for intuitive experimental design and crowd-sourced data analytics.
 
