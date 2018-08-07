@@ -28,7 +28,7 @@ To learn more about Rezonator, click on a topic in the sidebar, for information 
 * corpus data available 
 * languages available
 * Rezonator Analytics
-* games
+* [games](https://github.com/johnwdubois/rezonator_v2/wiki/6.-Games)
 * opportunities to contribute to the Rezonator community 
 
 --John W. DuBois
