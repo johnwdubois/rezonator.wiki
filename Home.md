@@ -29,8 +29,8 @@ To learn more about Rezonator, click on a topic in the sidebar:
 * [Rezonator fundamentals](https://github.com/johnwdubois/rezonator_v2/wiki/2.-Fundamentals)
 * [Rezonator features](https://github.com/johnwdubois/rezonator_v2/wiki/3.-Features)
 * research tools and strategies, including Rezonator Analytics
-* [corpus data available](https://github.com/johnwdubois/rezonator_v2/wiki/5.-Data) 
-* [languages available](https://github.com/johnwdubois/rezonator_v2/wiki/5.-Data)
+* [corpus data](https://github.com/johnwdubois/rezonator_v2/wiki/5.-Data) 
+* [languages](https://github.com/johnwdubois/rezonator_v2/wiki/5.-Data)
 * [games](https://github.com/johnwdubois/rezonator_v2/wiki/6.-Games)
 * opportunities to contribute to the **[Rezonator community](https://github.com/johnwdubois/rezonator_v2/wiki/7.-Community)**
 
