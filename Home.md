@@ -1,8 +1,10 @@
 Welcome to Rezonator! 
 
-In our wiki we post goals, plans, specifications, ideas, feedback, and so on for the development of Rezonator. 
+In our wiki we post our goals, plans, and specifications for the development of Rezonator. 
 
-Rezonator is a project to explore the dynamics of human engagement. We strive to capture the expressive complexity and creative flux of human interaction in conversation. We also try make the process interesting and even fun, for players and researchers alike. Rezonator is an open-source project, offered under the [MIT License](https://github.com/johnwdubois/rezonator_v2/blob/master/LICENSE).
+For our public-facing website, go to [**Rezonator.com**](https://rezonator.com/). Here you can [**download**](https://rezonator.com/download/) the latest release of Rezonator.
+
+Rezonator is a project to explore the dynamics of human engagement. We strive to capture the expressive complexity and creative flux of human interaction in conversation. We also try make the process interesting and even fun, for players and researchers alike. Rezonator is an open-source project, offered under the [**MIT License**](https://github.com/johnwdubois/rezonator_v2/blob/master/LICENSE).
 
 Rezonator is both a tool for linguistic research and a word game engine. Unifying factors that link Rezonator's functions as research tool and word game engine include:
 * built on the fundamental principles of dialogic resonance (DuBois 2014, [_Towards a Dialogic Syntax_](https://github.com/johnwdubois/rezonator_v2/blob/master/DuBois_2014_Towards_a_Dialogic_Syntax.pdf))
