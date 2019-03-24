@@ -35,13 +35,12 @@ The following is an example of a game design that will build on the Rezonator wo
 * [RezTet](https://github.com/johnwdubois/rezonator_v2/wiki/6.1--RezTet:-A-game-of-words-in-all-the-right-places) (currently under development)
 
 To learn more about Rezonator, click on a topic in the sidebar:
-* [development plans](https://github.com/johnwdubois/rezonator_v2/wiki/1.-Roadmap:-Rezonator-Development)
-* [Rezonator fundamentals](https://github.com/johnwdubois/rezonator_v2/wiki/2.-Fundamentals)
-* [Rezonator features](https://github.com/johnwdubois/rezonator_v2/wiki/3.-Features)
-* research tools and strategies, including Rezonator Analytics
-* [corpus data](https://github.com/johnwdubois/rezonator_v2/wiki/5.-Data) 
-* [languages](https://github.com/johnwdubois/rezonator_v2/wiki/5.-Data)
-* [games](https://github.com/johnwdubois/rezonator_v2/wiki/6.-Games)
-* opportunities to contribute to the **[Rezonator community](https://github.com/johnwdubois/rezonator_v2/wiki/7.-Community)**
+* [**Roadmap**](https://github.com/johnwdubois/rezonator/wiki/1.-Roadmap)
+* [**Fundamentals**](https://github.com/johnwdubois/rezonator/wiki/2.-Fundamentals)
+* [**Features**](https://github.com/johnwdubois/rezonator/wiki/3.-Features)
+* [**Research**](https://github.com/johnwdubois/rezonator/wiki/5.-Research): Research tools and strategies, including Rezonator Analytics
+* [**Data**](https://github.com/johnwdubois/rezonator_v2/wiki/6.-Data) 
+* [**Languages**](https://github.com/johnwdubois/rezonator_v2/wiki/6.-Data)
+* [**Games**](https://github.com/johnwdubois/rezonator_v2/wiki/7.-Games)
+* [**Community**](https://github.com/johnwdubois/rezonator_v2/wiki/8.-Community)**: Opportunities to contribute to the Rezonator community    
 
---John W. DuBois
