@@ -35,12 +35,12 @@ The following is an example of a game design that will build on the Rezonator wo
 * [RezTet](https://github.com/johnwdubois/rezonator/wiki/7.-Games#reztet) (currently under development)
 
 To learn more about Rezonator, check out the following in the sidebar:
-* [**Roadmap**](https://github.com/johnwdubois/rezonator/wiki/1.-Roadmap)
-* [**Fundamentals**](https://github.com/johnwdubois/rezonator/wiki/2.-Fundamentals)
-* [**Features**](https://github.com/johnwdubois/rezonator/wiki/3.-Features)
-* [**Research**](https://github.com/johnwdubois/rezonator/wiki/5.-Research): Research tools and strategies, including Rezonator Analytics
-* [**Data**](https://github.com/johnwdubois/rezonator_v2/wiki/6.-Data) 
-* [**Languages**](https://github.com/johnwdubois/rezonator_v2/wiki/6.-Data#languages)    
-* [**Games**](https://github.com/johnwdubois/rezonator_v2/wiki/7.-Games)
-* [**Community**](https://github.com/johnwdubois/rezonator_v2/wiki/8.-Community): Opportunities to contribute to the Rezonator community    
+* [**Roadmap:**](https://github.com/johnwdubois/rezonator/wiki/1.-Roadmap) Plans for Rezonator development
+* [**Fundamentals**](https://github.com/johnwdubois/rezonator/wiki/2.-Fundamentals) Basic structures that underlie the design of Rezonator
+* [**Features:**](https://github.com/johnwdubois/rezonator/wiki/3.-Features) Features and functionality of Rezonator
+* [**Research:**](https://github.com/johnwdubois/rezonator/wiki/5.-Research) Research tools and strategies, including Rezonator Analytics
+* [**Data:**](https://github.com/johnwdubois/rezonator_v2/wiki/6.-Data) Types of data for use with Rezonator 
+* [**Languages:**](https://github.com/johnwdubois/rezonator_v2/wiki/6.-Data#languages) Extending Rezonator to apply to additional languages    
+* [**Games:**](https://github.com/johnwdubois/rezonator_v2/wiki/7.-Games) Design principles and game concepts for games of resonance
+* [**Community:**](https://github.com/johnwdubois/rezonator_v2/wiki/8.-Community) Opportunities to contribute to the Rezonator community    
 
