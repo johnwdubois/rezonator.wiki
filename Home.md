@@ -31,10 +31,10 @@ As a word game engine, the focus is on building:
 
 As a word game engine, Rezonator captures salient information about user actions - including timestamps for every mouseclick or touch gesture. We seek to reveal clues about human perceptions of the nature of engagement in dialogue, by  offering rich support for intuitive experimental design, as well as crowd-sourced data analytics for dialogue. The goal is to more deeply understand the linguistic, cognitive, and interactional processes that underlie the dynamics of engagement in interaction.
 
-The following is an example of a game design that will build on the Rezonator word game engine:
-* [RezTet](https://github.com/johnwdubois/rezonator_v2/wiki/6.1--RezTet:-A-game-of-words-in-all-the-right-places) (currently under development)
+The following is an example of a game design that will build on the Rezonator word game engine:    
+* [RezTet](https://github.com/johnwdubois/rezonator/wiki/7.-Games#reztet) (currently under development)
 
-To learn more about Rezonator, click on a topic in the sidebar:
+To learn more about Rezonator, check out the following in the sidebar:
 * [**Roadmap**](https://github.com/johnwdubois/rezonator/wiki/1.-Roadmap)
 * [**Fundamentals**](https://github.com/johnwdubois/rezonator/wiki/2.-Fundamentals)
 * [**Features**](https://github.com/johnwdubois/rezonator/wiki/3.-Features)
@@ -42,5 +42,5 @@ To learn more about Rezonator, click on a topic in the sidebar:
 * [**Data**](https://github.com/johnwdubois/rezonator_v2/wiki/6.-Data) 
 * [**Languages**](https://github.com/johnwdubois/rezonator_v2/wiki/6.-Data)
 * [**Games**](https://github.com/johnwdubois/rezonator_v2/wiki/7.-Games)
-* [**Community**](https://github.com/johnwdubois/rezonator_v2/wiki/8.-Community)**: Opportunities to contribute to the Rezonator community    
+* [**Community**](https://github.com/johnwdubois/rezonator_v2/wiki/8.-Community): Opportunities to contribute to the Rezonator community    
 
