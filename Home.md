@@ -1,8 +1,8 @@
 Welcome to Rezonator! 
 
-In our wiki we post our goals, plans, and specifications for the development of Rezonator. 
+In our wiki we post our goals, plans, and functions that we intend to develop for Rezonator. 
 
-Rezonator is a project to explore the dynamics of human engagement. We strive to capture the expressive complexity and creative flux of human interaction in conversation. We also try make the process interesting and even fun, for players and researchers alike. Rezonator is an open-source project, offered under the [**MIT License**](https://github.com/johnwdubois/rezonator_v2/blob/master/LICENSE).
+Rezonator is a project to explore the dynamics of resonance and engagement in dialogue. We strive to capture the expressive complexity and creativity unleashed when people resonate in conversational interaction. We try make the process of inquiry interesting and fun, for players and researchers alike. Rezonator is an open-source project, offered under the [**MIT License**](https://github.com/johnwdubois/rezonator_v2/blob/master/LICENSE).
 
 For our public-facing website, go to [**Rezonator.com**](https://rezonator.com/). Here you can [**download**](https://rezonator.com/download/) the latest release of Rezonator.
 
@@ -33,9 +33,6 @@ As a word game engine, the focus is on building:
 
 As a word game engine, Rezonator captures salient information about user actions - including timestamps for every mouseclick or touch gesture. We seek to reveal clues about human perceptions of the nature of engagement in dialogue, by  offering rich support for intuitive experimental design, as well as crowd-sourced data analytics for dialogue. The goal is to more deeply understand the linguistic, cognitive, and interactional processes that underlie the dynamics of engagement in interaction.
 
-The following is an example of a game design that will build on the Rezonator word game engine:    
-* [RezTet](https://github.com/johnwdubois/rezonator/wiki/7.-Games#reztet) (currently under development)
-
 To learn more about Rezonator, check out the following in the sidebar:
 * [**Roadmap:**](https://github.com/johnwdubois/rezonator/wiki/1.-Roadmap) Plans for Rezonator development
 * [**Fundamentals**](https://github.com/johnwdubois/rezonator/wiki/2.-Fundamentals) Basic structures that underlie the design of Rezonator
@@ -45,4 +42,3 @@ To learn more about Rezonator, check out the following in the sidebar:
 * [**Languages:**](https://github.com/johnwdubois/rezonator_v2/wiki/6.-Data#languages) Extending Rezonator to apply to additional languages    
 * [**Games:**](https://github.com/johnwdubois/rezonator_v2/wiki/7.-Games) Design principles and game concepts for games of resonance
 * [**Community:**](https://github.com/johnwdubois/rezonator_v2/wiki/8.-Community) Opportunities to contribute to the Rezonator community    
-
