@@ -38,7 +38,7 @@ To learn more about Rezonator, check out the following (or see the sidebar):
 * [**Roadmap:**](https://github.com/johnwdubois/rezonator/wiki/1.-Roadmap) Plans for Rezonator development
 * [**Fundamentals:**](https://github.com/johnwdubois/rezonator/wiki/2.-Fundamentals) Basic structures that underlie the design of Rezonator
 * [**Functions:**](https://github.com/johnwdubois/rezonator/wiki/3.-Functions) Features and functionality of Rezonator
-* [**Resources:**](https://github.com/johnwdubois/rezonator/wiki/4.-Resources) Links to selected resources that may be useful for building Rezonator
+* [**Resources:**](https://github.com/johnwdubois/rezonator/wiki/4.-Resources) Links to selected resources that may be useful for building Rezonator  
 * [**Research:**](https://github.com/johnwdubois/rezonator/wiki/5.-Research) Research tools and strategies, including Rezonator Analytics
 * [**Data:**](https://github.com/johnwdubois/rezonator/wiki/6.-Data) Types of data for use with Rezonator 
 * [**Languages:**](https://github.com/johnwdubois/rezonator/wiki/6.-Data#languages) Extending Rezonator to apply to additional languages   
