@@ -1,4 +1,4 @@
-#The Rezonator Project   
+## The Rezonator Project   
 
 Welcome to Rezonator! 
 
